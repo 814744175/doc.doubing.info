@@ -1,0 +1,8 @@
+{
+    "label": "浏览器插件",
+    "position": 30,
+    "link": {
+      "type": "doc",
+      "id": "taokezhaoshang/browser/extension"
+    }
+  }
